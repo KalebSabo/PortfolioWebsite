@@ -17,9 +17,9 @@ Welcome to my portfolio! As a passionate engineer, maker, and game developer, I 
 - **Eragon Robot**  
   Project Eragon is a 4-servo biped robot built with Arduino and 3D-printed parts. It explores basic locomotion, adaptability to different environments, and thermal management concepts. Future goals include integrating sensors for autonomy and experimenting with radiative cooling panels for space-like simulations.
 
-- **SzaberDesign**  
-  An upcoming website focused on engineering principles and 3D printed design. SzaberDesign aims to provide innovative solutions and insights into various engineering challenges.
-https://SzaberDesign.com
+- **SzaboMakes**  
+  A cyber-physical development lab focused on engineering logs, robotics, and local-first AI/hardware builds.
+https://szabomakes.com
 
 - **Godot Games (alias: ShadowedHands)**  
   Experimental 2D games, prototypes, and platformers built under my developer alias.
@@ -48,7 +48,7 @@ The site is fully static, responsive, and hosted via GitHub Pages with a custom 
 │   │   ├── home/           # Home-page media
 │   │   ├── radiative-cooling/
 │   │   ├── eragon/
-│   │   ├── szaber-design/
+│   │   ├── szabo-makes/
 │   │   └── godot/
 │   └── videos/
 └── pages/                  # Project detail pages (kebab-case)
