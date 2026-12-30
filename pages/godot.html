@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kaleb Sabo's Games</title>
+  <title>Godot Games — Kaleb Sabo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="../css/design.css" rel="stylesheet">
 </head>
 <body>
@@ -16,54 +19,90 @@
     <a href="godot.html" class="active">Godot Games</a>
   </nav>
 
-  <div class="heading">
-    <h1 class="heading">Godot Games on Itch.io</h1>
-  </div>
-
-  <div class="grid-container">
-    <iframe
-      frameborder="0"
-      src="https://itch.io/embed/3833714?linkback=true&amp;border_width=0&amp;bg_color=06000f&amp;fg_color=ffffff&amp;link_color=fa5c5c&amp;border_color=333333"
-      width="550"
-      height="165"
-      title="Through the Asteroids on itch.io"
-      loading="lazy"></iframe>
-
-    <div class="card-1">
-      <p class="inner-details">
-        Under the alias, <b>ShadowedHands</b>, I have been working on making games using the Godot Engine and
-        publishing them on Itch.io.
-      </p>
-    </div>
-
-    <div class="card-1">
-      <p class="inner-details">
-        Part of the <a href="https://20_games_challenge.gitlab.io/">20 Games Challenge</a>, I am creating games from scratch
-        using GDscript and my own art. Its a fun exercise in figuring out
-        the development cycle where I have to wear many hats to get a game across
-        the finish line.<br>Planning to post the scripts on my GitHub soon!
-      </p>
-      <p class="inner-details">
-        So far I have made 4 classic games in my own style. Pong,
-        Jetpack Joyride, Space Invader and Asteroids!
-        <br><a href="https://shadowedhands.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io Profile</a>
-      </p>
-    </div>
-
-    <img src="../assets/images/godot/itchio-profile.png" class="grasp-image" alt="Itch.io Profile Snapshot">
-
-    <div class="card-1">
-      <p class="inner-details">
-        You can also follow me on my X account where I post updates and artwork for my games<br>
-        <a href="https://x.com/ArtAndExplosion" target="_blank" rel="noopener noreferrer">ArtAndExplosion</a>
-      </p>
-    </div>
-
-    <p class="inner-details">
-      Check out some of the comments from players below!<br> From my most recent game "Through the Asteroids!"
+  <header class="page-header">
+    <div class="eyebrow">Game Dev · Godot · GDScript</div>
+    <h1>Godot Games on Itch.io</h1>
+    <p class="subtitle">
+      Arcade-style games built from scratch under the ShadowedHands alias as part of the 20 Games Challenge.
     </p>
-    <img src="../assets/images/godot/through-the-asteroids-comments.jpg" class="grasp-image" alt="Through the Asteroids Comments">
-  </div>
+    <div class="hero-links" style="margin-top: 24px;">
+      <a href="https://shadowedhands.itch.io/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Itch.io Profile &#8599;</a>
+      <a href="https://x.com/ArtAndExplosion" class="btn btn-outline" target="_blank" rel="noopener noreferrer">@ArtAndExplosion on X &#8599;</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+
+    <section class="section">
+      <div class="section-label">Playable Build</div>
+      <div class="section-title">Featured Release — Through the Asteroids</div>
+      <div class="card">
+        <div class="embed-wrap">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3833714?linkback=true&amp;border_width=0&amp;bg_color=06000f&amp;fg_color=ffffff&amp;link_color=fa5c5c&amp;border_color=333333"
+            width="550"
+            height="165"
+            title="Through the Asteroids on itch.io"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">20 Games Challenge</div>
+      <div class="section-title">Process &amp; Releases</div>
+      <div class="grid-2">
+
+        <div class="card">
+          <h2>ShadowedHands</h2>
+          <p class="card-copy">
+            Under the alias <strong>ShadowedHands</strong>, I build and publish games using the Godot Engine on Itch.io.
+          </p>
+          <p class="card-copy">
+            As part of the <a href="https://20_games_challenge.gitlab.io/" target="_blank" rel="noopener noreferrer">20 Games Challenge</a>, I create games from scratch using GDScript and my own artwork — wearing every hat to take a project from prototype to release.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Completed Classics</h2>
+          <p class="card-copy" style="margin-bottom: 14px;">
+            So far I have shipped 4 classic arcade games in my own style:
+          </p>
+          <ul class="styled-list">
+            <li>Pong</li>
+            <li>Jetpack Joyride</li>
+            <li>Space Invaders</li>
+            <li>Asteroids (<em>Through the Asteroids!</em>)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Itch.io Portfolio</h2>
+          <img src="../assets/images/godot/itchio-profile.png" alt="Itch.io Profile Snapshot" class="project-image">
+        </div>
+
+        <div class="card">
+          <h2>Player Feedback</h2>
+          <img src="../assets/images/godot/through-the-asteroids-comments.jpg" alt="Through the Asteroids Comments" class="project-image">
+          <p class="media-caption">Player comments from <em>Through the Asteroids!</em> on Itch.io.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Kaleb Sabo</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://shadowedhands.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a>
+        <a href="https://github.com/KalebSabo" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="../js/main.js"></script>
 </body>

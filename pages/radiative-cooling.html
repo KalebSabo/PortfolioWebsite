@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Radiative Cooling Simulation</title>
+  <title>Radiative Cooling Simulation — Kaleb Sabo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="../css/design.css" rel="stylesheet">
 </head>
 <body>
@@ -16,25 +19,82 @@
     <a href="godot.html">Godot Games</a>
   </nav>
 
-  <div class="heading">
-    <h1 class="heading">Space Radiative Cooling Simulation</h1>
-  </div>
-  <img src="../assets/images/radiative-cooling/popout.jpg" alt="Radiative Cooling Simulation Popout" class="LeftBanner">
-  <div class="grid-container">
-    <div class="card-1">
-      <p class="inner-details">
-        <a href="https://github.com/KalebSabo/radiative-cooling-simulator"><b>GitHub Repository</b></a>
-        <br>
-        <a href="https://radiative-cooling-simulator-kalebsabo.streamlit.app"><b>Streamlit App</b></a>
-        <img src="../assets/images/radiative-cooling/simulation.png" alt="Space Radiative Cooling Simulation" class="card-image">
-      </p>
-      <p class="inner-details">
-        Python-based simulator exploring radiative cooling technologies inspired by SpaceX's reusable heat shielding. Focuses on modeling thermal protection systems (TPS) for high-heat environments,
-        with potential applications in orbital data centers for passive heat dissipation in vacuum conditions. Uses NumPy/SciPy for net cooling power calculations, spectral emissivity modeling, and material comparisons.
-      </p>
-      <img src="../assets/images/radiative-cooling/graph.jpg" alt="Radiative Cooling Simulation Graph" class="card-image">
+  <header class="page-header">
+    <div class="eyebrow">Physics Simulation · Python</div>
+    <h1>Space Radiative Cooling Simulation</h1>
+    <p class="subtitle">
+      Modeling thermal protection systems and passive vacuum heat dissipation with NumPy and SciPy.
+    </p>
+    <div class="hero-links" style="margin-top: 24px;">
+      <a href="https://radiative-cooling-simulator-kalebsabo.streamlit.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Launch Streamlit App &#8599;</a>
+      <a href="https://github.com/KalebSabo/radiative-cooling-simulator" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub Repository &#8599;</a>
     </div>
-  </div>
+  </header>
+
+  <main class="page-container">
+
+    <section class="section">
+      <div class="section-label">Overview</div>
+      <div class="section-title">Thermal Modeling &amp; Applications</div>
+      <div class="grid-2">
+
+        <div class="card">
+          <h2>About the Simulator</h2>
+          <p class="card-copy">
+            Python-based simulator exploring radiative cooling technologies inspired by SpaceX's reusable heat shielding. Focuses on modeling thermal protection systems (TPS) for high-heat environments, with potential applications in orbital data centers for passive heat dissipation in vacuum conditions.
+          </p>
+          <p class="card-copy">
+            Uses <strong>NumPy</strong> and <strong>SciPy</strong> for net cooling power calculations, spectral emissivity modeling, and material comparisons.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Core Capabilities</h2>
+          <ul class="styled-list">
+            <li><strong>Net Cooling Power:</strong> Balances radiative emission against absorbed solar/environmental flux.</li>
+            <li><strong>Spectral Emissivity:</strong> Evaluates material performance across infrared and solar bands.</li>
+            <li><strong>Interactive Exploration:</strong> Deployed via Streamlit for live parameter sweeps and material comparisons.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Visuals</div>
+      <div class="section-title">Simulation Output &amp; Plots</div>
+      <div class="grid-2">
+
+        <div class="card col-span-2">
+          <h2>Simulator Interface</h2>
+          <img src="../assets/images/radiative-cooling/simulation.png" alt="Space Radiative Cooling Simulation" class="project-image">
+        </div>
+
+        <div class="card">
+          <h2>Cooling Power Curves</h2>
+          <img src="../assets/images/radiative-cooling/graph.jpg" alt="Radiative Cooling Simulation Graph" class="project-image">
+        </div>
+
+        <div class="card">
+          <h2>Parameter Popout</h2>
+          <img src="../assets/images/radiative-cooling/popout.jpg" alt="Radiative Cooling Simulation Popout" class="project-image">
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Kaleb Sabo</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/KalebSabo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kalebsabo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="../js/main.js"></script>
 </body>

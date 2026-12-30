@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SzaboMakes</title>
+  <title>SzaboMakes — Kaleb Sabo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="../css/design.css" rel="stylesheet">
 </head>
 <body>
@@ -16,33 +19,66 @@
     <a href="godot.html">Godot Games</a>
   </nav>
 
-  <div class="heading">
-    <h1 class="heading">SzaboMakes</h1>
-  </div>
-  <img src="../assets/images/szabo-makes/SzaboMakesWebsiteScreenshot.png" alt="SzaboMakes Logo" class="LeftBanner">
-  <div class="grid-container">
-    <div class="card-1">
-      <p class="inner-details">
-        <u>Introduction:</u><br>
-        SzaboMakes is a cyber-physical development lab focused on engineering principles, hardware builds, and autonomous systems.<br>
-        It serves as the home for engineering logs, writeups, and lessons learned across ongoing robotics and local AI projects.
-      </p>
-      <p class="inner-details">
-        <u>Active Project Showcase:</u><br>
-        Project ALICE — Local-first, security-conscious home AI/SI architecture<br>
-        Project Eragon — Compact ~30 cm 3D-printed bipedal robot<br>
-        Additive Manufacturing &amp; Cyber-Physical Prototyping
-      </p>
+  <header class="page-header">
+    <div class="eyebrow">Cyber-Physical Lab</div>
+    <h1>SzaboMakes</h1>
+    <p class="subtitle">
+      Engineering logs, hardware builds, additive manufacturing, and local-first autonomous systems.
+    </p>
+    <div class="hero-links" style="margin-top: 24px;">
+      <a href="https://szabomakes.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Visit SzaboMakes.com &#8599;</a>
+      <a href="https://szabomakes.com/projects/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Project Directory &#8599;</a>
+      <a href="https://szabomakes.com/logs/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Engineering Logs &#8599;</a>
     </div>
-    <div class="card-1">
-      <p class="inner-details">
-        <u>Website Links:</u><br>
-        <a href="https://szabomakes.com/" target="_blank" rel="noopener noreferrer">SzaboMakes.com</a><br>
-        <a href="https://szabomakes.com/projects/" target="_blank" rel="noopener noreferrer">Project Directory (/projects)</a><br>
-        <a href="https://szabomakes.com/logs/" target="_blank" rel="noopener noreferrer">Engineering Logs (/logs)</a>
-      </p>
-    </div>
-  </div>
+  </header>
 
+  <main class="page-container">
+
+    <section class="section">
+      <div class="section-label">Lab Overview</div>
+      <div class="section-title">Mission &amp; Active Tracks</div>
+      <div class="grid-2">
+
+        <div class="card">
+          <h2>Introduction</h2>
+          <p class="card-copy">
+            SzaboMakes is a cyber-physical development lab focused on engineering principles, hardware builds, and autonomous systems.
+          </p>
+          <p class="card-copy">
+            It serves as the home for engineering logs, writeups, and lessons learned across ongoing robotics and local AI projects.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Active Project Showcase</h2>
+          <ul class="styled-list">
+            <li><strong>Project ALICE:</strong> Local-first, security-conscious home AI/SI architecture bridging cloud reasoning with physical hardware.</li>
+            <li><strong>Project Eragon:</strong> Compact ~30 cm 3D-printed bipedal robot transitioning toward simulation-driven gait control.</li>
+            <li><strong>Additive Manufacturing:</strong> Custom mechanical enclosures, brackets, and cyber-physical prototyping.</li>
+          </ul>
+        </div>
+
+        <div class="card col-span-2">
+          <h2>SzaboMakes.com Preview</h2>
+          <img src="../assets/images/szabo-makes/SzaboMakesWebsiteScreenshot.png" alt="SzaboMakes Website Screenshot" class="project-image">
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Kaleb Sabo</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://szabomakes.com/" target="_blank" rel="noopener noreferrer">SzaboMakes</a>
+        <a href="https://github.com/KalebSabo" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
 </body>
 </html>

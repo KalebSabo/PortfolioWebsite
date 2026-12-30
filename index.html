@@ -33,6 +33,59 @@
 
   <main class="page-container">
 
+    <!-- Featured Projects -->
+    <section class="section">
+      <div class="section-label">Projects</div>
+      <div class="section-title">Featured Work</div>
+      <div class="grid-2">
+
+        <div class="card project-card">
+          <div>
+            <div class="project-meta">Physics Simulation · Python</div>
+            <h2 style="margin-top: 6px;">Space Radiative Cooling Simulator</h2>
+            <p>
+              Thermal protection and passive vacuum heat-dissipation simulator using NumPy/SciPy for spectral emissivity and material comparisons.
+            </p>
+          </div>
+          <a href="pages/radiative-cooling.html" class="project-link">Explore project &#8594;</a>
+        </div>
+
+        <div class="card project-card">
+          <div>
+            <div class="project-meta">Robotics · ESP32 · FreeRTOS</div>
+            <h2 style="margin-top: 6px;">Project Eragon — Bipedal Robot</h2>
+            <p>
+              Compact ~30 cm 3D-printed bipedal robot transitioning from MK1 hardware into an Isaac Sim Digital Twin for RL gait training.
+            </p>
+          </div>
+          <a href="pages/eragon-robot.html" class="project-link">Explore project &#8594;</a>
+        </div>
+
+        <div class="card project-card">
+          <div>
+            <div class="project-meta">Cyber-Physical Lab · AI</div>
+            <h2 style="margin-top: 6px;">SzaboMakes &amp; Project ALICE</h2>
+            <p>
+              Cyber-physical development lab housing engineering logs, additive manufacturing builds, and local-first home AI architecture.
+            </p>
+          </div>
+          <a href="pages/szabo-makes.html" class="project-link">Explore project &#8594;</a>
+        </div>
+
+        <div class="card project-card">
+          <div>
+            <div class="project-meta">Game Dev · Godot · GDScript</div>
+            <h2 style="margin-top: 6px;">Godot Games on Itch.io</h2>
+            <p>
+              Arcade-inspired games built from scratch under the ShadowedHands alias as part of the 20 Games Challenge.
+            </p>
+          </div>
+          <a href="pages/godot.html" class="project-link">Explore project &#8594;</a>
+        </div>
+
+      </div>
+    </section>
+
     <!-- Skills -->
     <section class="section">
       <div class="section-label">Expertise</div>
@@ -87,7 +140,7 @@
           <h2>Education</h2>
           <img src="assets/images/home/arizona-desert.png" alt="University of Arizona"
                style="border-radius: 10px; margin-bottom: 18px; max-height: 130px; width: 100%; object-fit: cover;">
-          <p style="color: var(--text-muted); font-size: 14px; line-height: 1.8; margin-bottom: 18px;">
+          <p class="card-copy" style="margin-bottom: 18px;">
             <strong>Bachelor's of Applied Computing</strong><br>
             Network Operations<br>
             <span style="color: var(--text-faint);">University of Arizona</span>
@@ -105,7 +158,7 @@
       <div class="card" style="text-align: center; padding: 44px 32px;">
         <div style="font-size: 2.2rem; margin-bottom: 14px; line-height: 1;">&#128187;</div>
         <h2 style="font-size: 1.2rem; margin-bottom: 10px;">View My Work on GitHub</h2>
-        <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 24px; max-width: 360px; margin-left: auto; margin-right: auto;">
+        <p class="card-copy" style="margin-bottom: 24px; max-width: 380px; margin-left: auto; margin-right: auto;">
           Source code for all projects — simulations, robotics, games, and more.
         </p>
         <a href="https://github.com/KalebSabo" class="btn btn-primary" target="_blank" rel="noopener noreferrer">github.com/KalebSabo</a>
@@ -121,6 +174,17 @@
     </div>
 
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Kaleb Sabo</span>
+      <div class="footer-links">
+        <a href="https://github.com/KalebSabo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kalebsabo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://szabomakes.com/" target="_blank" rel="noopener noreferrer">SzaboMakes</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="js/main.js"></script>
 </body>

@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eragon Robot</title>
+  <title>Eragon Robot — Kaleb Sabo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="../css/design.css" rel="stylesheet">
 </head>
 <body>
@@ -16,89 +19,120 @@
     <a href="godot.html">Godot Games</a>
   </nav>
 
-  <div class="heading">
-    <h1 class="heading">Eragon Robot</h1>
-  </div>
-
-  <div class="project-grid">
-
-    <div class="card-full">
-      <h2>Project Overview</h2>
-      <p class="inner-details">
-        Eragon is a compact, mostly 3D-printed bipedal walking robot standing approximately 30 cm (1 ft) tall. Built as an advanced, hands-on engineering platform, this project focuses on servo control, basic gait generation, balance feedback loops, and physical mechanical/electrical integration.
-      </p>
-      <p class="inner-details">
-        <a href="https://github.com/KalebSabo/thermal-robot-Eragon" target="_blank" rel="noopener noreferrer"><b>GitHub Repository</b></a>
-      </p>
+  <header class="page-header">
+    <div class="eyebrow">Robotics · ESP32 · FreeRTOS</div>
+    <h1>Eragon Robot</h1>
+    <p class="subtitle">
+      Compact ~30 cm 3D-printed bipedal walking robot focused on servo control, gait generation, and balance feedback.
+    </p>
+    <div class="hero-links" style="margin-top: 24px;">
+      <a href="https://github.com/KalebSabo/thermal-robot-Eragon" class="btn btn-primary" target="_blank" rel="noopener noreferrer">GitHub Repository &#8599;</a>
     </div>
+  </header>
 
-    <div class="card-half">
-      <h2>Technical Specifications</h2>
-      <table class="specs-table">
-        <tr>
-          <th>Component</th>
-          <th>Value / Technology</th>
-        </tr>
-        <tr>
-          <td><b>Microcontroller</b></td>
-          <td>ESP32 (Dual-Core)</td>
-        </tr>
-        <tr>
-          <td><b>Actuators</b></td>
-          <td>MG996R High-Torque Servos</td>
-        </tr>
-        <tr>
-          <td><b>RTOS</b></td>
-          <td>FreeRTOS (Task Management)</td>
-        </tr>
-        <tr>
-          <td><b>CAD Software</b></td>
-          <td>FreeCAD</td>
-        </tr>
-        <tr>
-          <td><b>Sensors</b></td>
-          <td>IMU Balance Feedback</td>
-        </tr>
-      </table>
-    </div>
+  <main class="page-container">
 
-    <div class="card-half">
-      <h2>System Architecture</h2>
-      <p class="inner-details">
-        The engineering layout balances physical hardware limitations with processing performance:
-      </p>
-      <ul class="inner-details">
-        <li><b>Mechanical Design:</b> Custom-designed pelvis chassis and leg geometry optimized for structural integrity and torque distribution.</li>
-        <li><b>Firmware Architecture:</b> Multithreaded core management via FreeRTOS to decouple time-critical balance adjustments from sequence gait schedules.</li>
-      </ul>
-    </div>
+    <section class="section">
+      <div class="section-label">Overview</div>
+      <div class="section-title">Platform &amp; Architecture</div>
+      <div class="grid-2">
 
-    <div class="card-full">
-      <h2>Development Phase: MK1 to Digital Twin</h2>
-      <p class="inner-details">
-        Following the complete hardware assembly and physical integration of the MK1 platform, the project strategy pivoted toward virtual modeling.
-      </p>
-      <p class="inner-details">
-        <b>Current Status:</b> Actively transitioning the development track into a <b>Digital Twin simulation</b> space within <b>Isaac Sim</b>. This allows for safe, high-fidelity gait training, physics evaluation, and reinforcement learning optimization before flashing updated control blocks back to the physical hardware.
-      </p>
-    </div>
-
-    <div class="card-full">
-      <h2>Media &amp; Project Renders</h2>
-      <div class="media-placeholder-grid">
-        <div class="media-box">
-          <img src="../assets/images/eragon/robot-leg-mk1.png" alt="FreeCAD structural design of Eragon robot leg MK1">
+        <div class="card col-span-2">
+          <h2>Project Overview</h2>
+          <p class="card-copy">
+            Eragon is a compact, mostly 3D-printed bipedal walking robot standing approximately 30 cm (1 ft) tall. Built as an advanced, hands-on engineering platform, this project focuses on servo control, basic gait generation, balance feedback loops, and physical mechanical/electrical integration.
+          </p>
         </div>
-        <div class="media-box">
-          <img src="../assets/images/eragon/left-leg-mk1.jpg" alt="Physical left leg assembly build for Eragon MK1">
+
+        <div class="card">
+          <h2>Technical Specifications</h2>
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Value / Technology</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Microcontroller</td>
+                <td>ESP32 (Dual-Core)</td>
+              </tr>
+              <tr>
+                <td>Actuators</td>
+                <td>MG996R High-Torque Servos</td>
+              </tr>
+              <tr>
+                <td>RTOS</td>
+                <td>FreeRTOS (Task Management)</td>
+              </tr>
+              <tr>
+                <td>CAD Software</td>
+                <td>FreeCAD</td>
+              </tr>
+              <tr>
+                <td>Sensors</td>
+                <td>IMU Balance Feedback</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <div class="media-box">
-          <span>[ Video: Isaac Sim Locomotion Run ]</span>
+
+        <div class="card">
+          <h2>System Architecture</h2>
+          <p class="card-copy" style="margin-bottom: 14px;">
+            The engineering layout balances physical hardware constraints with real-time control performance:
+          </p>
+          <ul class="styled-list">
+            <li><strong>Mechanical Design:</strong> Custom-designed pelvis chassis and leg geometry optimized for structural integrity and torque distribution.</li>
+            <li><strong>Firmware Architecture:</strong> Multithreaded core management via FreeRTOS to decouple time-critical balance adjustments from sequence gait schedules.</li>
+          </ul>
+        </div>
+
+        <div class="card col-span-2">
+          <h2>Development Phase: MK1 to Digital Twin</h2>
+          <p class="card-copy">
+            Following complete hardware assembly and physical integration of the MK1 platform, the project strategy pivoted toward virtual modeling.
+          </p>
+          <p class="card-copy">
+            <strong>Current Status:</strong> Actively transitioning into a <strong>Digital Twin simulation</strong> inside <strong>Isaac Sim</strong> — enabling safe, high-fidelity gait training, physics evaluation, and reinforcement learning optimization before flashing updated control loops back to physical hardware.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Media</div>
+      <div class="section-title">CAD &amp; Hardware Builds</div>
+      <div class="card">
+        <div class="media-grid">
+          <div class="media-box">
+            <img src="../assets/images/eragon/robot-leg-mk1.png" alt="FreeCAD structural design of Eragon robot leg MK1">
+          </div>
+          <div class="media-box">
+            <img src="../assets/images/eragon/left-leg-mk1.jpg" alt="Physical left leg assembly build for Eragon MK1">
+          </div>
+          <div class="media-box">
+            <span>&#127909;</span>
+            <span>Isaac Sim Locomotion Run (Coming Soon)</span>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Kaleb Sabo</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/KalebSabo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kalebsabo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="../js/main.js"></script>
 </body>
