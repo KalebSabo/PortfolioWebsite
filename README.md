@@ -18,7 +18,7 @@ Welcome to my portfolio! As a passionate engineer, maker, and game developer, I 
   Project Eragon is a 4-servo biped robot built with Arduino and 3D-printed parts. It explores basic locomotion, adaptability to different environments, and thermal management concepts. Future goals include integrating sensors for autonomy and experimenting with radiative cooling panels for space-like simulations.
 
 - **SzaboMakes**  
-  A cyber-physical development lab focused on engineering logs, robotics, and local-first AI/hardware builds.
+  A physical AI lab focused on engineering logs, robotics, and local-first AI/hardware builds.
 https://szabomakes.com
 
 - **Godot Games (alias: ShadowedHands)**  
